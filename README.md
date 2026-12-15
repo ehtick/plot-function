@@ -28,7 +28,7 @@ example, the following code will create a Cartesian coordinate plot of the
 function DemoFunc over the domain -40 through 40 in both x and y with a
 step size of 0.4:
 
-```
+```d
 use <plot_function.scad>
 DemoFunc = function(x, y) 2*(1.5 + cos(x*x + y*y/4));
 PlotFunction(DemoFunc, [-40, 0.4, 40], [-40, 0.4, 40]);
@@ -45,7 +45,7 @@ corresponding plot routine. For example, the following code will create a
 Cartesian coordinate plot of the following function #1 over the domain -40
 through 40 in both x and y with a step size of 0.4:
 
-```
+```d
 include <plot_function.scad>
 function Func1(x, y) = 2*(1.5 + cos(x*x + y*y/4));
 PlotFunction(1, [-40, 0.4, 40], [-40, 0.4, 40]);
@@ -62,7 +62,7 @@ for the old modality, so that Func1 and others are accessible.
 A variety of usage demonstrations are in the demo_plot_function.scad file,
 and the API for the three plotting modules is as follows:
 
-```
+```d
 // Plots either a function literal or the numbered function Func1 through
 // Func9, where FuncN is either the function literal or the number 1 through 9.
 // Each function is a function of x and y.
